@@ -62,6 +62,18 @@ Analytics projects focused on **business performance analysis, data transformati
 
 **Tools:** SQL | PostgreSQL | Excel | Power BI
 
+### ⚡ Electricity Distribution Financial Modelling and Revenue Analysis
+
+An Excel-based financial modelling project analysing annual import fixed charges, customer distribution, customer growth and revenue contributions across three UK electricity distribution networks: London Power Networks (LPN), Eastern Power Networks (EPN) and South Eastern Power Networks (SEPN), covering 2021–2026.
+
+The project applies Excel lookup functions, conditional aggregation, financial calculations, PivotTables and percentage-change analysis to generate structured financial reports and validate analytical outputs.
+
+**Tools:** Microsoft Excel 2024 | XLOOKUP | VLOOKUP | SUMIFS | COUNTIFS | PivotTables
+
+**Deliverables:** Excel financial modelling workbook and six supporting PDF reports.
+
+**[View Project 1 on GitHub](https://github.com/Ogechi-Godson-Ogu/Project-1-Electricity-Distribution-Financial-Modelling)
+
 ---
 
 ## 🔬 Research Interests
